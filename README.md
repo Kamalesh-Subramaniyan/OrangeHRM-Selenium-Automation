@@ -1,133 +1,180 @@
-# OrangeHRM Selenium Automation Project
+# 🚀 OrangeHRM Selenium Automation Framework
 
-## Project Goal
-
-This project demonstrates manual and automated testing of the OrangeHRM demo application .
-
-Automation is implemented using Selenium WebDriver with Java, TestNG, and Page Object Model (POM).
-The project covers functional, regression, and data-driven testing scenarios for HR modules such as
-Login, Employee Management (PIM), Leave, and Admin.
+A web automation testing project developed using **Java, Selenium WebDriver, TestNG, and Maven** to automate key functionalities of the OrangeHRM application. The framework follows the **Page Object Model (POM)** design pattern to ensure maintainability, reusability, and scalability of test scripts.
 
 ---
 
-- **OrangeHRM Demo URL:** [https://opensource-demo.orangehrmlive.com](https://opensource-demo.orangehrmlive.com/web/index.php/auth/login)
+## 📌 Project Overview
+
+This project demonstrates automated testing of the OrangeHRM web application by validating important business workflows such as login, employee management, leave management, dashboard navigation, and logout functionality.
+
+The framework is designed to reduce manual testing effort and provide a structured approach for UI test automation.
 
 ---
 
-## Technology Stack
+## 🌐 Application Under Test
+
+**OrangeHRM Demo Application**
+
+🔗 https://opensource-demo.orangehrmlive.com
+
+---
+
+## 🛠️ Technology Stack
 
 - **Language:** Java
-- **UI Automation:** Selenium WebDriver
-- **Test Framework:** TestNG
-- **Reporting:** Extent Reports / Allure Reports
-- **Dependency Management & Build:** Maven
-- **Browser Management:** WebDriverManager
-- **CI/CD:** Jenkins (optional)
+- **Automation Tool:** Selenium WebDriver
+- **Testing Framework:** TestNG
+- **Build Tool:** Maven
+- **Design Pattern:** Page Object Model (POM)
 - **Version Control:** Git & GitHub
+- **IDE:** Eclipse
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
-```
-OrangeHRM-Selenium-Automation/
+```text
+Automation_project
 │
-├── src/main/java/
-│   ├── pages/          # Page classes (LoginPage, DashboardPage, etc.)
-│   ├── utils/          # Utility files (ExcelReader, ConfigReader, etc.)
+├── src
+│   ├── main
+│   │   └── java
+│   │       ├── pages
+│   │       └── utils
+│   │
+│   └── test
+│       ├── java
+│       │   └── tests
+│       └── resources
 │
-├── src/test/java/
-│   ├── tests/          # Test classes (LoginTest, PIMTest, LeaveTest, etc.)
-│
-├── testdata/           # Test data files (Excel/CSV)
-├── reports/            # Extent/Allure reports
-├── screenshots/        # Screenshots on test failure
-├── pom.xml             # Maven dependencies
+├── pom.xml
+├── testng.xml
 └── README.md
-
 ```
 
 ---
 
-## Pre-requisites
+## ✨ Automated Features
 
-- Install Java JDK 17
-- Install [Eclipse/IntelliJ IDEA/VS Code]
-- Install [TestNG plugin]
-- Maven installed
-- Browser (Chrome/Firefox/Edge)
+### 🔐 Login Module
+- Verify valid login functionality
+- Validate authentication process
+- Ensure successful user access
+
+### 📊 Dashboard Module
+- Dashboard page verification
+- Navigation validation
+- User session validation
+
+### 👤 Employee Management
+- Add employee workflow automation
+- Employee information validation
+
+### 📝 Leave Management
+- Leave application process testing
+- Leave request validation
+
+### 🚪 Logout Functionality
+- Verify successful logout
+- Validate session termination
+
+---
+
+## 🧪 Test Components
+
+### Page Classes
+- Login
+- Dashboard
+- AddEmployee
+- Leaveapply
+- Logout
+
+### Test Classes
+- BaseTest
+- LoginTest
+- DashboardTest
+
+---
+
+## ⚙️ Prerequisites
+
+Before running the project, ensure the following software is installed:
+
+- Java JDK 8 or higher
+- Maven
+- Eclipse IDE
+- Google Chrome Browser
 - Git
 
 ---
 
-## Configuration
+## 🚀 Installation & Setup
 
-All configurable values are present in:
-`src/test/resources/config.properties`
+### Clone Repository
 
-```properties
-base.url=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
-admin.username=Admin
-admin.password=admin123
-timeout=10
-browser=chrome
+```bash
+git clone https://github.com/Kamalesh-Subramaniyan/OrangeHRM-Selenium-Automation.git
 ```
 
-## Key Features
+### Navigate to Project Folder
 
-- **Login Module →** Valid, Invalid, Empty credentials.
-- **Dashboard Module →** Widgets, navigation, logout.
-- **PIM Module →** Add/Search/Edit/Delete employee.
-- **Leave Module →** Apply leave, validate balance, reject past dates.
-- **Admin Module →** Add/Edit/Delete users, role assignment.
-- **Reporting:** Detailed HTML reports + screenshots on failure
-- **Thread-safe TestContext:** For sharing data across tests
-
----
-
-## Installation & Setup
-
+```bash
+cd OrangeHRM-Selenium-Automation
 ```
-# Clone repository
-git clone: https://github.com/siddhugurubhetti8483/SDET-OrangeHRM-Selenium-Automation.git
 
-# Go to project folder
-cd OrangeHRM-Selenium
+### Install Dependencies
 
-# Install dependencies
+```bash
 mvn clean install
 ```
 
-## How to Run Tests
+---
 
-### Run all tests using Maven:
+## ▶️ Running the Tests
 
-```
+### Execute All Tests
+
+```bash
 mvn test
 ```
 
-### Run specific test class
+### Execute Using TestNG Suite
 
-```
-mvn -Dtest=LoginTest test
-```
-
-### Run with TestNG suite file
-
-```
+```bash
 mvn clean test -DsuiteXmlFile=testng.xml
 ```
 
-## Test Reports
+---
 
-- **ExtentReports (HTML):** `target/extent-report.html`
-- **Cucumber (Console & Summary):** printed in console
+## 📈 Key Highlights
 
-- Screenshots of test failures are stored in: `target/screenshots/<testMethodName>.png`
+✅ Selenium WebDriver Automation
+
+✅ Page Object Model (POM)
+
+✅ Maven Project Structure
+
+✅ TestNG Integration
+
+✅ Reusable Test Framework
+
+✅ Automated Validation of Core HR Workflows
+
+✅ Scalable and Maintainable Test Design
 
 ---
 
-- CI/CD pipeline integration with Jenkins
-- Docker & Selenium Grid for distributed testing
-- Integration with Allure Reports
-- API testing integration (RestAssured)
+## 👨‍💻 Author
+
+**Kamalesh Subramaniyan**
+
+B.Tech Information Technology
+
+Interested in Software Testing, Quality Assurance, and Test Automation.
+
+---
+
+## 📄 License
+
+This project is created for educational, learning, and portfolio purposes.
